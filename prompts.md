@@ -1,5 +1,12 @@
 # Prompt Log
 
+## 2026-12-01T11:05:58-0500 — Keep compact launch buttons in one row
+
+Paraphrased request: Fix the new JupyterLite badge markup so it remains in the same centered button row as the Callysto and Colab badges instead of rendering as a separate left-aligned paragraph.
+
+Hostname: m4-mini
+Active agent: Codex
+
 ## 2026-12-01T10:54:15-0500 — Replace inconsistent launch badges
 
 Paraphrased request: Create a consistent set of compact replacement badges for Callysto, Colab, and JupyterLite in the images folder, rather than scaling the existing mismatched button artwork.

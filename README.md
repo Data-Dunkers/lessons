@@ -10,9 +10,11 @@ If you are doing the condensed workshop that focuses on the **Hoops** activity, 
 
 See [this document](https://github.com/Data-Dunkers/lessons/blob/main/lessons.ipynb) for the list of suggested lessons.
 
-## Colab vs Callysto
+## Colab, Callysto, and JupyterLite
 
-Many of the notebooks include links to [Colab](https://colab.research.google.com/) and [Callysto](https://hub.callysto.ca/). Your choice will depend on your specific situation. If your school district blocks or has not enabled Colab, Callysto should work for you. 
+Many of the notebooks include links to [Colab](https://colab.research.google.com/), [Callysto](https://hub.callysto.ca/), and [JupyterLite](https://datadunkers.ca/jupyterlite/). Your choice will depend on your specific situation. If your school district blocks or has not enabled Colab or Callysto, JupyterLite can run supported notebooks directly in the browser.
+
+JupyterLite saves notebook changes in the browser, so download a copy of your work before closing the browser or submit it according to your teacher's instructions.
 
 ## Cheatsheet
 
